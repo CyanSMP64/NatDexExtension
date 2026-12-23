@@ -1,6 +1,6 @@
 local function NatDexExtension()
 	local self = {
-		version = "1.2.2",
+		version = "1.2.3",
 		name = "Nat. Dex",
 		author = "CyanSixFour, UTDZac",
 		description = "Extension that allows for compatibility with the Emerald & FireRed Nat. Dex ROM hacks.",
@@ -3847,6 +3847,7 @@ local function NatDexExtension()
 		[318] = "318",
 		[319] = "Spicy Spray",
 		[320] = "Aura Guard",
+		[321] = "Special Order",
 	}
 
 	self.Data.natDexAbilityDescriptions = {
@@ -4820,6 +4821,10 @@ local function NatDexExtension()
 		},
 		[320] = {
 			NameKey = "Aura Guard",
+			Description = "Not implemented yet.",
+		},
+		[321] = {
+			NameKey = "Special Order",
 			Description = "Not implemented yet.",
 		},
 	}
@@ -16820,6 +16825,10 @@ local function NatDexExtension()
 		{
 			id = 320,
 			name = "Aura Guard",
+		},
+		{
+			id = 321,
+			name = "Special Order",
 		},
 	}
 
